@@ -1,0 +1,14 @@
+# Ignore model and dataset files
+*.pkl
+*.csv
+*.xlsx
+*.zip
+
+# Ignore Python environment
+venv/
+__pycache__/
+*.pyc
+
+# Ignore local cache and system files
+.DS_Store
+Thumbs.db
